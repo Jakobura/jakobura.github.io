@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jakobura.github.io/sitemap.xml
